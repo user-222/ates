@@ -1,147 +1,207 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>All-Terrain Education &amp; Services | Coming soon</title>
-  <meta name="description" content="Field-based vocational training for outdoor educators across Sydney and NSW: four-wheel driving, first aid and water rescue, delivered on your site. Website coming soon.">
-  <meta name="theme-color" content="#1a344f">
-  <link rel="icon" href="logo.png">
-  <meta property="og:title" content="All-Terrain Education & Services">
-  <meta property="og:description" content="Training for outdoor educators, delivered where you work. Website coming soon.">
-  <meta property="og:image" content="logo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --navy: #1a344f;
-      --green: #3f765f;
-      --green-deep: #2f5d4a;
-      --paper: #ffffff;
-      --mist: #eef3f0;
-      --ink: #1a344f;
-      --muted: #4d6073;
-      color-scheme: light;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-padding-top: 1rem; }
-    body {
-      margin: 0;
-      font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
-      color: var(--ink);
-      background: var(--paper);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--green-deep); text-underline-offset: 3px; }
-    a:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 2px; }
-
-    .wrap { width: min(100% - 2.5rem, 62rem); margin-inline: auto; }
-
-    /* Hero */
-    header { padding: clamp(2.5rem, 7vw, 5rem) 0 clamp(2rem, 5vw, 3.5rem); text-align: center; }
-    .logo { width: min(100%, 26rem); height: auto; display: block; margin: 0 auto clamp(1.5rem, 4vw, 2.5rem); }
-    h1 {
-      font-size: clamp(2rem, 5.2vw, 3.4rem);
-      line-height: 1.08;
-      font-weight: 750;
-      font-stretch: 85%;
-      letter-spacing: -0.015em;
-      margin: 0 auto 1.1rem;
-      max-width: 22ch;
-      text-wrap: balance;
-    }
-    .lede { font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--muted); max-width: 40rem; margin: 0 auto 1.75rem; text-wrap: pretty; }
-    .status {
-      display: inline-block;
-      background: var(--navy);
-      color: #fff;
-      font-weight: 600;
-      padding: .6rem 1.2rem;
-      border-radius: 999px;
-      font-size: .98rem;
-    }
-
-    /* Contour band: nod to the topographic maps outdoor educators navigate by */
-    .contours { display: block; width: 100%; height: clamp(70px, 12vw, 140px); color: var(--green); }
-
-    /* Services */
-    .services { background: var(--mist); padding: clamp(2.5rem, 6vw, 4rem) 0; }
-    h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); font-stretch: 85%; font-weight: 700; margin: 0 0 1.5rem; }
-    .grid { display: grid; gap: 1.75rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
-    .grid h3 { font-size: 1.15rem; margin: 0 0 .4rem; padding-left: .9rem; border-left: 4px solid var(--green); line-height: 1.25; }
-    .grid p { margin: 0; color: var(--muted); padding-left: calc(.9rem + 4px); }
-    .note { margin: 2rem 0 0; font-size: 1rem; color: var(--muted); max-width: 44rem; }
-
-    /* Contact */
-    .contact { padding: clamp(2.5rem, 6vw, 4rem) 0; }
-    .contact p { margin: 0 0 .5rem; max-width: 40rem; }
-    .contact .details { font-size: 1.15rem; font-weight: 600; margin-top: 1rem; }
-    .contact .details span { display: block; }
-
-    footer { background: var(--navy); color: #d7e0e8; padding: 1.5rem 0; font-size: .92rem; }
-    footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between; }
-    footer p { margin: 0; }
-
-    /* One page-load moment: the contour band draws in */
-    .contours path { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.4s ease-out .2s forwards; }
-    @keyframes draw { to { stroke-dashoffset: 0; } }
-    @media (prefers-reduced-motion: reduce) {
-      .contours path { animation: none; stroke-dashoffset: 0; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All-Terrain Education &amp; Services</title>
+<meta name="description" content="Accredited first aid, water safety and outdoor skills training for outdoor educators across Sydney and NSW, delivered on your site with realistic scenarios.">
+<meta name="theme-color" content="#1a344f">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-  <header>
-    <div class="wrap">
-      <img class="logo" src="logo.png" alt="All-Terrain Education &amp; Services logo: a compass above a mountain range" width="1428" height="840">
-      <h1>Training for outdoor educators, delivered where you work.</h1>
-      <p class="lede">We are building our website. In the meantime, All-Terrain Education &amp; Services is taking enquiries from outdoor education organisations across Sydney and New South Wales.</p>
-      <span class="status">Website coming soon</span>
-    </div>
-  </header>
-
-  <svg class="contours" viewBox="0 0 1200 140" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-    <path d="M0 110 C150 70 260 130 420 95 S700 40 860 85 S1100 120 1200 80" opacity=".95"/>
-    <path d="M0 98 C150 58 260 118 420 83 S700 28 860 73 S1100 108 1200 68" opacity=".7"/>
-    <path d="M0 86 C150 46 260 106 420 71 S700 16 860 61 S1100 96 1200 56" opacity=".5"/>
-    <path d="M0 74 C150 34 260 94 420 59 S700 4 860 49 S1100 84 1200 44" opacity=".32"/>
-    <path d="M0 126 C150 90 260 142 420 112 S700 62 860 104 S1100 134 1200 100" opacity=".5"/>
-  </svg>
-
-  <main>
-    <section class="services" aria-labelledby="services-heading">
-      <div class="wrap">
-        <h2 id="services-heading">What we will offer</h2>
-        <div class="grid">
-          <div>
-            <h3>Four-wheel driving</h3>
-            <p>Practical 4WD training, including recovery, for staff who drive in challenging conditions.</p>
-          </div>
-          <div>
-            <h3>First aid and remote area first aid</h3>
-            <p>Delivered by practising medical professionals, in the bush settings your staff work in.</p>
-          </div>
-          <div>
-            <h3>Water rescue</h3>
-            <p>Perform Water Rescue training that reflects kayaking and other water activities.</p>
-          </div>
-        </div>
-        <p class="note">One provider for the qualifications your organisation needs to maintain, taught on your site or alongside your scheduled field activities.</p>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="All-Terrain Education &amp; Services home"><img src="assets/logo-horizontal.png" alt="All-Terrain Education &amp; Services" width="1731" height="262"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#approach">Our approach</a>
+      <details class="menu"><summary>Courses</summary><div class="menu-panel"><div class="menu-col"><a class="menu-cat" href="courses/index.html#first-aid">First aid</a><ul><li><a href="courses/hltaid009.html"><b>HLTAID009</b> Provide Cardiopulmonary Resuscitation</a></li><li><a href="courses/hltaid011.html"><b>HLTAID011</b> Provide First Aid</a></li></ul></div><div class="menu-col"><a class="menu-cat" href="courses/index.html#outdoor">Outdoor skills</a><ul><li><a href="courses/riiveh305f.html"><b>RIIVEH305F</b> Operate and Maintain a Four Wheel Drive Vehicle</a></li><li><a href="courses/fwpcot2254.html"><b>FWPCOT2254</b> Maintain Chainsaws</a></li><li><a href="courses/fwpcot2273.html"><b>FWPCOT2273</b> Trim and Cut Felled Trees</a></li><li><a href="courses/fwpcot2254-fwpcot2273.html"><b>FWPCOT2254, FWPCOT2273</b> Course Set - Maintain Chainsaws, Trim and Cut Felled Trees</a></li></ul></div><a class="menu-all" href="courses/index.html">All courses</a></div></details><a class="nav-courses" href="courses/index.html">Courses</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#trainers">Trainers</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="btn solid" href="index.html#contact">Plan your training</a>
+  </div>
+</header>
+<main>
+<!-- ============ Hero ============ -->
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <h1 id="hero-title">Outdoor education training, tailored for you.</h1>
+    <div class="side">
+      <p class="lede">Accredited first aid, four-wheel drive and water safety training, delivered at your site and built around the realities of your programs.</p>
+      <div class="cta-row">
+        <a class="btn solid" href="#contact">Plan your team's training</a>
+        <a class="btn line" href="#courses">Explore courses</a>
       </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <p>&copy; <span id="year">2026</span> All-Terrain Education &amp; Services Pty. Ltd.</p>
-      <p>Serving Sydney and New South Wales</p>
     </div>
-  </footer>
+    <ul class="facts" style="grid-column:1/-1">
+      <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sydney and broader NSW</li>
+      <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>On site or in the field</li>
+      <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Nationally recognised training</li>
+    </ul>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 380" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--bg)"/><stop offset="1" stop-color="var(--mist)"/></linearGradient>
+      <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d9aa9"/><stop offset="1" stop-color="#a9c0bd"/></linearGradient>
+      <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f765f"/><stop offset="1" stop-color="#2f5d4a"/></linearGradient>
+      <linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a344f"/><stop offset="1" stop-color="#13243b"/></linearGradient>
+    </defs>
+    <rect width="1440" height="380" fill="url(#sky)"/>
+    <g fill="none" stroke="var(--green)" stroke-width="1.4">
+      <path class="contour" d="M0 120 C180 80 300 140 480 105 S820 40 1000 90 S1300 130 1440 85" opacity=".55"/>
+      <path class="contour" d="M0 100 C180 60 300 120 480 85 S820 20 1000 70 S1300 110 1440 65" opacity=".35"/>
+      <path class="contour" d="M0 80 C180 40 300 100 480 65 S820 0 1000 50 S1300 90 1440 45" opacity=".2"/>
+    </g>
+    <path d="M0 250 L150 190 L260 220 L420 150 L560 205 L700 160 L860 215 L1010 170 L1180 210 L1320 175 L1440 200 V380 H0Z" fill="url(#far)" opacity=".75"/>
+    <path d="M0 290 L120 245 L230 270 L380 205 L470 235 L610 150 L720 215 L800 195 L930 255 L1060 215 L1200 260 L1330 230 L1440 250 V380 H0Z" fill="url(#mid)"/>
+    <path d="M610 150 L720 215 L800 195 L700 240 Z" fill="#8cc7aa" opacity=".35"/>
+    <path d="M380 205 L470 235 L410 250 Z" fill="#8cc7aa" opacity=".3"/>
+    <path d="M0 380 V320 L170 285 L320 310 L470 280 L640 318 L820 288 L980 316 L1160 282 L1320 305 L1440 290 V380Z" fill="url(#near)"/>
+    <path d="M1060 380 C1100 350 1180 352 1230 330 S1330 310 1440 316 V380Z" fill="#3f765f" opacity=".55"/>
+    <path class="route" d="M140 372 C240 340 300 330 360 318 S470 300 520 262 S580 190 610 152" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <g transform="translate(610 152)"><circle r="7" fill="#fff"/><circle r="3.5" fill="#3f765f"/><path d="M0 -6 V-44" stroke="#fff" stroke-width="2.5"/><path d="M0 -44 L24 -36 L0 -28Z" fill="#fff"/></g>
+    <g fill="#fff"><circle cx="360" cy="318" r="5"/><circle cx="520" cy="262" r="5"/></g>
+  </svg>
+</section>
 
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<!-- ============ The ATES Approach ============ -->
+<section class="approach band" id="approach" aria-labelledby="approach-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="approach-title">The ATES Approach</h2>
+      <p class="tag">Experienced. Accredited. Ready.</p>
+      <p class="lede">Our trainers bring real industry experience, our training meets national standards, and our scenarios prepare your people to act for real.</p>
+    </div>
+    <div class="principles">
+      <article class="principle">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 8 L28 24 L24 40 L20 24Z" fill="currentColor"/><path d="M8 24 L24 20 L40 24 L24 28Z" fill="currentColor" opacity=".45"/></svg>
+        <h3>Real industry experience</h3>
+        <p>Trainers from outdoor education, emergency services and medicine who have lived and understand your environment.</p>
+      </article>
+      <article class="principle">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="6" width="32" height="36" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15 16h18M15 23h18M15 30h9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="34" cy="36" r="7" fill="currentColor"/><path d="M31 36l2 2 4-4" fill="none" stroke="var(--bg)" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3>Accredited for compliance</h3>
+        <p>Nationally recognised qualifications, issued through our partner Registered Training Organisations, keep your staff current and your organisation compliant.</p>
+      </article>
+      <article class="principle">
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 40 L18 18 L26 30 L32 22 L44 40Z" fill="currentColor" opacity=".45"/><path d="M18 18 L26 30 L32 22 L44 40 H4Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M32 22 V6" stroke="currentColor" stroke-width="2.5"/><path d="M32 6 L42 9.5 L32 13Z" fill="currentColor"/></svg>
+        <h3>Ready for the real thing</h3>
+        <p>High-quality simulations built around your sites, activities and procedures challenge staff to apply their skills under pressure, so the first time isn't the real time.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Courses ============ -->
+<section class="band" id="courses" aria-labelledby="courses-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="courses-title">What we deliver</h2>
+      <p class="lede">The essential outdoor qualifications from one provider, each taught with scenarios drawn from your own programs.</p>
+      <p><a class="cat-link" href="courses/index.html">See all courses</a></p>
+    </div>
+    <div class="courses-grid">
+      <article class="course">
+        <svg class="art" viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="120" fill="#1a344f"/><path d="M0 95 C80 70 140 105 220 82 S340 60 400 78 V120 H0Z" fill="#2f5d4a"/><g transform="translate(200 52)"><rect x="-22" y="-8" width="44" height="16" rx="3" fill="#fff"/><rect x="-8" y="-22" width="16" height="44" rx="3" fill="#fff"/></g><path d="M0 40 H120 l10 -16 12 34 10 -26 8 8 H400" fill="none" stroke="#72b294" stroke-width="2.5" opacity=".7"/></svg>
+        <div class="body">
+          <h3>First aid</h3>
+          <p>From CPR to advanced and remote first aid, with realistic casualty scenarios.</p>
+          <ul><li>CPR and first aid</li><li>Advanced and remote area first aid</li><li>Oxygen therapy and pain management</li></ul>
+          <p class="scenario"><b>Sample scenario</b>A student falls on a bushwalk two hours from the nearest road, and your staff must assess, treat and plan the evacuation.</p>
+          <a class="cat-link" href="courses/index.html#first-aid">View first aid courses</a>
+        </div>
+      </article>
+      <article class="course">
+        <svg class="art" viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="120" fill="#1a344f"/><path d="M0 70 C50 60 100 80 150 70 S250 60 300 70 S370 80 400 72 V120 H0Z" fill="#2f5d4a"/><path d="M0 88 C50 78 100 98 150 88 S250 78 300 88 S370 98 400 90" fill="none" stroke="#72b294" stroke-width="2.5"/><path d="M0 104 C50 94 100 114 150 104 S250 94 300 104 S370 114 400 106" fill="none" stroke="#72b294" stroke-width="2.5" opacity=".6"/><g transform="translate(200 48)"><circle r="20" fill="none" stroke="#fff" stroke-width="8"/><circle r="20" fill="none" stroke="#3f765f" stroke-width="8" stroke-dasharray="15.7 15.7"/></g></svg>
+        <div class="body">
+          <h3>Water safety</h3>
+          <p>Lifeguard and water rescue training for pools, inland waters and the open ocean.</p>
+          <ul><li>Pool and inland open water lifeguard</li><li>Water rescue, from basic to complex and open water</li><li>Aquatic supervision for education settings</li></ul>
+          <p class="scenario"><b>Sample scenario</b>A kayak capsizes in moving water during a river journey, and staff must reach, rescue and care for the paddler.</p>
+          <span class="cat-soon">Courses coming soon</span>
+        </div>
+      </article>
+      <article class="course">
+        <svg class="art" viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="120" fill="#1a344f"/><path d="M0 90 L90 55 L160 80 L250 40 L330 75 L400 60 V120 H0Z" fill="#3f765f"/><path d="M0 120 C100 100 180 112 260 96 S360 88 400 92 V120Z" fill="#13243b"/><path d="M30 116 C110 98 190 104 260 90 S350 80 400 84" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 8" opacity=".8"/><g transform="translate(250 76)"><rect x="-26" y="-14" width="52" height="16" rx="3" fill="#fff"/><path d="M-16 -14 L-10 -26 H12 L18 -14Z" fill="#fff"/><circle cx="-15" cy="4" r="7" fill="#13243b" stroke="#fff" stroke-width="3"/><circle cx="15" cy="4" r="7" fill="#13243b" stroke="#fff" stroke-width="3"/></g></svg>
+        <div class="body">
+          <h3>Outdoor skills</h3>
+          <p>Four-wheel drive and chainsaw training built on real field experience, on terrain like yours.</p>
+          <ul><li>Operating and maintaining a four-wheel drive</li><li>Maintaining chainsaws</li><li>Trimming and cutting felled trees</li></ul>
+          <p class="scenario"><b>Sample scenario</b>A fallen tree blocks the fire trail out of camp, and staff must clear it safely before driving the group out.</p>
+          <a class="cat-link" href="courses/index.html#outdoor">View outdoor skills courses</a>
+        </div>
+      </article>
+    </div>
+      </div>
+</section>
+
+<!-- ============ How it works ============ -->
+<section class="how band" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="how-title">How it works</h2>
+      <p class="lede">From first conversation to a qualified, confident team, with training planned around your calendar.</p>
+    </div>
+    <ol class="trail">
+      <li><span class="pin">1</span><h3>Tell us about your team</h3><p>Your sites, activities, staff numbers and which qualifications are due.</p></li>
+      <li><span class="pin">2</span><h3>We tailor the program</h3><p>Scenarios and content shaped around your environment, procedures and policies.</p></li>
+      <li><span class="pin">3</span><h3>We train on site</h3><p>At your school, campsite or in the field, alongside your scheduled activities.</p></li>
+      <li><span class="pin">4</span><h3>Qualified and ready</h3><p>Accredited certification, and staff who have already practised applying it for real.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ Trainers ============ -->
+<section class="band trainers" id="trainers" aria-labelledby="trainers-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="trainers-title">Taught by people who've been there</h2>
+      <p class="lede">Three decades of combined outdoor education experience, backed by careers in the Rural Fire Service, paramedicine and anaesthetics.</p>
+    </div>
+    <div class="team">
+      <article class="person"><span class="avatar" aria-hidden="true">BD</span><h3>Blake Dutton</h3><p class="role">Director</p><p class="bio">Army Cadets Captain and experienced Rural Fire Service firefighter with 10 years outdoor education experience, including complex 4WD operations and vehicle recovery.</p></article>
+      <article class="person"><span class="avatar" aria-hidden="true">NC</span><h3>Nathan Crabtree</h3><p class="role">Director</p><p class="bio">Army Cadets Lieutenant and professional Anaesthetist with 11 years outdoor education experience, bringing clinical expertise to field medicine.</p></article>
+      <article class="person"><span class="avatar" aria-hidden="true">DS</span><h3>David Smith</h3><p class="role">Director</p><p class="bio">Army Cadets Lieutenant and NSW Paramedic with 8 years outdoor education experience, teaching across both medical and field activities.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section class="contact band" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div>
+      <h2 id="contact-title">Let's talk about your team</h2>
+      <p class="lede">Email us about your sites, staff and the training you need, and we'll come back with a tailored training plan and quote.</p>
+    </div>
+    <div class="email-card">
+      <span>Send us an email</span>
+      <a class="email-big" href="mailto:hello@ates.example?subject=Training%20enquiry">hello@ates.example</a>
+      <p>It helps to include your organisation, roughly how many staff need training, and which courses you're interested in.</p>
+      <a class="btn solid" href="mailto:hello@ates.example?subject=Training%20enquiry">Email us</a>
+      <p class="area"><b>Service area:</b> Sydney and broader NSW</p>
+    </div>
+  </div>
+</section>
+
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="about">
+      <a class="brand" href="index.html"><img src="assets/logo-header.png" alt="All-Terrain Education &amp; Services" width="1329" height="795"></a>
+      <p>Accredited outdoor education training for schools and organisations across Sydney and NSW, delivered on site or in the field.</p>
+    </div>
+    <div><h3>Explore</h3><ul><li><a href="index.html#approach">Our approach</a></li><li><a href="courses/index.html">Courses</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#trainers">Trainers</a></li></ul></div>
+    <div><h3>Contact</h3><ul><li><a href="mailto:hello@ates.example">hello@ates.example</a></li><li>Sydney and broader NSW</li></ul></div>
+    <div class="members"><h3>Member of</h3><div class="badges"><span class="badge"><img src="assets/iag-member.png" alt="Proud member of Industry Association Group" width="351" height="360"></span></div></div>
+    <div class="legal"><p>&copy; <span class="year">2026</span> All-Terrain Education &amp; Services</p></div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
