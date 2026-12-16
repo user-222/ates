@@ -16,7 +16,7 @@
     menuBtn.addEventListener("click", () => setOpen(!top.classList.contains("open")));
     document.getElementById("site-nav")?.addEventListener("click", e => { if (e.target.closest("a")) setOpen(false); });
     document.addEventListener("keydown", e => { if (e.key === "Escape" && top.classList.contains("open")) { setOpen(false); menuBtn.focus(); } });
-    window.matchMedia("(min-width: 901px)").addEventListener("change", e => { if (e.matches) setOpen(false); });
+    window.matchMedia("(min-width: 1021px)").addEventListener("change", e => { if (e.matches) setOpen(false); });
   }
 
   // Courses menu: close when clicking elsewhere or pressing Escape
