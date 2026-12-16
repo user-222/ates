@@ -225,3 +225,10 @@ a{color:var(--green-deep);text-underline-offset:3px}
 @media(max-width:720px){.members{grid-column:auto}}
 
 @media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- RTO disclaimers ---------- */
+.ccard{display:flex;flex-direction:column}
+.ccard .tag-pill{align-self:flex-start}
+.cdisc{display:block;margin-top:auto;padding-top:.55rem;border-top:1px solid var(--line);font-size:.8rem;line-height:1.4;color:var(--muted);font-weight:400}
+.rto-statements{display:grid;gap:.3rem;justify-items:end;text-align:right}
+@media(max-width:720px){.rto-statements{justify-items:start;text-align:left}}

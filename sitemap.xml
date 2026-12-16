@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ates.au/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://ates.au/courses/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://ates.au/courses/hltaid009.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://ates.au/courses/hltaid011.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://ates.au/courses/riiveh305f.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://ates.au/courses/fwpcot2254.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://ates.au/courses/fwpcot2273.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://ates.au/courses/fwpcot2254-fwpcot2273.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://ates.au/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ates.au/courses/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ates.au/courses/hltaid009.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ates.au/courses/hltaid011.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ates.au/courses/siscaqu020.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ates.au/courses/hltaid009-siscaqu020.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ates.au/courses/riiveh305f.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ates.au/courses/fwpcot2254.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ates.au/courses/fwpcot2273.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ates.au/courses/fwpcot2254-fwpcot2273.html</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
