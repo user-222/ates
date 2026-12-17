@@ -247,10 +247,19 @@ a{color:var(--green-deep);text-underline-offset:3px}
 @media(max-width:820px){.services{grid-template-columns:minmax(0,1fr)}}
 
 /* ---------- Header: tighter spacing on narrow laptops and tablets, so the links stay on one line ---------- */
+/* Wider screens: the header always stays on one line. The links never wrap;
+   instead the logo gives up width (largest at the top of the page, smaller once scrolled). */
+@media(min-width:1021px){
+.top .wrap{flex-wrap:nowrap}
+.top .brand{flex:0 1 436px;transition:flex-basis .2s}
+.top.scrolled .brand{flex-basis:330px}
+.top .brand img,.top.scrolled .brand img{display:block;width:100%;height:auto;max-width:436px}
+.nav{flex:none;flex-wrap:nowrap}
+.nav a,.menu summary{white-space:nowrap}
+}
 @media(min-width:1021px) and (max-width:1180px){
 .top .wrap{gap:1rem}
 .nav{column-gap:1rem}
 .nav a,.menu summary{font-size:.92rem}
 .top .btn{padding:.5rem .95rem;font-size:.9rem}
-.top .brand img{height:clamp(34px,3.6vw,46px)}
 }
