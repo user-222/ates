@@ -259,7 +259,7 @@ a{color:var(--green-deep);text-underline-offset:3px}
 .top.scrolled .brand{flex-basis:330px}
 .top .brand img,.top.scrolled .brand img{display:block;width:100%;height:auto;max-width:436px}
 .nav{flex:none;flex-wrap:nowrap}
-.nav a,.menu summary{white-space:nowrap}
+.nav>a,.menu summary{white-space:nowrap}
 }
 @media(min-width:1021px) and (max-width:1180px){
 .top .wrap{gap:1rem}
